@@ -12,7 +12,7 @@
 
 ---
 
-### 🌐 [Live Web App: http://localhost:5173](http://localhost:5173) | 💼 Developer Portfolio: [pratik-pt1908.netlify.app](https://pratik-pt1908.netlify.app)
+### 🌐 Live Web App: [ip-api-storage.netlify.app](https://ip-api-storage.netlify.app/) | 💼 Developer Portfolio: [pratik-pt1908.netlify.app](https://pratik-pt1908.netlify.app)
 
 </div>
 
